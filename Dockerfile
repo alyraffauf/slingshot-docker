@@ -25,7 +25,7 @@ FROM ${RUST_IMAGE} AS build
 
 # --- pinned source ------------------------------------------------------------
 ARG SLINGSHOT_REPO=https://tangled.org/microcosm.blue/microcosm-rs
-ARG SLINGSHOT_REF=9debf8d5a58107cf5dd5323252810d41f82b0765
+ARG SLINGSHOT_REF=5f240e4f32c0fd07700c0874f8987d8785a6d3dc
 ARG CARGO_PKG=slingshot
 
 WORKDIR /src
